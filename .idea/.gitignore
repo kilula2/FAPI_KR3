@@ -1,0 +1,14 @@
+# Default ignored files
+/shelf/
+/workspace.xml
+__pycache__/
+*.pyc
+*.db
+.env
+.venv/
+venv/
+*.sqlite3
+.DS_Store
+.pytest_cache/
+.vscode/
+.idea/
